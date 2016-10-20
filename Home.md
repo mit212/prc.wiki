@@ -2,7 +2,7 @@ Announcement Oct 20, 21
 =====================================
 1. Starting this week, the 2.12 Lab will be open to everyone on Thursdays (11am to 5pm) and Fridays (11am-1pm and 2pm-4pm).  These are the regular lab hours. Teams can attend any of these lab sections. Priority access to the platform will be for the 2 teams of a given lab section.
 
-2. Please fill in the (extended lab hour survey)[]
+2. Each team fill out one extended lab hour survey.
 
 3. Please ask questions about competition rules on Piazza so that everyone will get a consistent answer.
 
