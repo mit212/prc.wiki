@@ -12,7 +12,7 @@ Announcement Oct 20, 21
 
 6. Staff store all the Dynamixel in the shelf to protect them. If you need to get your two Dynamixels, ask Ryan.
 
-5. You can pick some storage boxes in the back of the lab to store your hardware.
+5. You can pick a storage box in the back of the lab to store your hardware.
 
 6. Before you leave the lab, please return all the tools you borrow and keep the lab space clean and organized.
 
