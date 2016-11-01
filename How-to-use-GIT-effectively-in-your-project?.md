@@ -18,6 +18,7 @@ We'll first go through a basic scenario where you want to copy the template prc 
 First we clone it down the whole repo to your PC as you did in the labs. And change the remote url to your team's repo on github
 ```
 git clone https://github.com/mit212/prc
+cd prc
 git remote set-url origin https://github.com/mit212/team1a.git  
 ```
 This repo includes the history of all the changes, so we can work without connected to internet.
