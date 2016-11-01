@@ -41,14 +41,15 @@ git gui  # show git gui
 ```
 1. Review the changes.
 ![1-review](image/1-review.png)
-2. Add the files that you want to commit.
+2. Add the files that you want to commit. (git add)
 ![2-add](image/2-add.png)
-3. Commit the changes.
+3. Commit the changes. (git commit)
 ![3-add](image/3-commit.png)
-4. Push the local commits to the remote site.
+4. Push the local commits to the remote site. (git push)
 ![4-push](image/4-push.png)
 
-Afterwards, you'll follow the flow of commit and push for the most of the time. Now we will have several how-to's of using git.
+Now you should see commits get pushed to ```https://github.com/mit212/team1a.git```
+From now on, you'll follow the flow of commit and push for the most of the time. Now we will have several how-to's of using git.
 
 ## How to update the local repo from the remote
 ```
@@ -62,4 +63,11 @@ Sometimes, two members in the team make changes to the same file. For example A 
 
 Sometimes git can help merging the changes, if the changes are in different files or different places in the same file. Then follow this [tutorial](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/) to resolve it and push it.
 
+## How to revoke changes I made since last commit.
+In git gui, select the file you want to revoke, and then Ctrl-J.
 
+## After setup the repo how to clone my repo on another computer.
+```git clone https://github.com/mit212/team1a.git```
+
+## More questions?
+Since git is so widely used, it is very easy to find answers of how to do X in git by literally typing the questions in Google. So hopefully now you can use git in the simplest work flow. Based on this, you can practice it and learn more techniques of git from online resources.
