@@ -25,6 +25,7 @@ Make a copy of the prc folder with your team id (e.g. team1a)
 cp -r prc team1a
 ```
 Then we can change/add/delete some files. For example, We do the following changes.
+
 1. In ```catkin_ws/src/me212bot/scripts```, we add ```obstacle_avoidance.py```.
 2. In ```catkin_ws/src/me212bot/scripts/apriltag_navi.py```, we change some parameters.
 3. We delete ```catkin_ws/src/me212bot/scripts/viz.launch```.
