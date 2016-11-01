@@ -13,10 +13,11 @@ Version control is a must for professional engineering. Huge companies like goog
 # How to use GIT?
 We'll first go through a basic scenario where you want to copy the template prc repo, make some changes and push to your team's remote site on github.com. Then we'll talk about some common issues when using git.
 
-## Basic flow
-First we clone it down the whole repo to your PC as you did in the labs.
+## Setup
+First we clone it down the whole repo to your PC as you did in the labs. And change the remote url to your team's repo on github
 ```
 git clone https://github.com/mit212/prc
+git remote set-url origin https://github.com/mit212/team1a.git  
 ```
 This repo includes the history of all the changes, so we can work without connected to internet.
 
@@ -33,6 +34,14 @@ Then we can change/add/delete some files. For example, We do the following chang
 Now we can commit the changes to the local repo on your machine. We will use GIT GUI to help us. You need to go into any place in the directory to invoke the gui.
 ```
 cd ~/team1a
-git gui
+git gui  # show git gui
 ```
+Review the changes.
+
+Add the files that you want to commit.
+
+Commit the changes.
+
+Push the local commits to the remote site.
+
 
