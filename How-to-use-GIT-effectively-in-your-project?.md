@@ -13,7 +13,8 @@ Version control is a must for professional engineering. Huge companies like goog
 # How to use GIT?
 We'll first go through a basic scenario where you want to copy the template prc repo, make some changes and push to your team's remote site on github.com. Then we'll talk about some common issues when using git.
 
-## Setup
+## Setup and do first commit and push
+### Setup your repo
 First we clone it down the whole repo to your PC as you did in the labs. And change the remote url to your team's repo on github
 ```
 git clone https://github.com/mit212/prc
@@ -25,6 +26,8 @@ Make a copy of the prc folder with your team id (e.g. team1a)
 ```
 cp -r prc team1a
 ```
+
+### Commit and push
 Then we can change/add/delete some files. For example, We do the following changes.
 
 1. In ```catkin_ws/src/me212bot/scripts```, we add ```obstacle_avoidance.py```.
@@ -36,12 +39,27 @@ Now we can commit the changes to the local repo on your machine. We will use GIT
 cd ~/team1a
 git gui  # show git gui
 ```
-Review the changes.
+1. Review the changes.
+![1-review](image/1-review.png)
+2. Add the files that you want to commit.
+![2-add](image/2-add.png)
+3. Commit the changes.
+![3-add](image/3-commit.png)
+4. Push the local commits to the remote site.
+![4-push](image/4-push.png)
 
-Add the files that you want to commit.
+Afterwards, you'll follow the flow of commit and push for the most of the time. Now we will have several how-to's of using git.
 
-Commit the changes.
+## How to update the local repo from the remote
+```
+cd ~/team1a
+git pull  # this needs to be done inside the local repo
+```
+It is a good practice that you always do git pull before starting to work on your local repo. Also, do commit and push your changes on a regular basis. These will avoid conflicts.
 
-Push the local commits to the remote site.
+## How to resolve conflicts
+Sometimes, two members in the team make changes to the same file. For example A changed a.py first and pushed it before B want to push. Then the push will not be successful. The first thing to do is make sure B commits the changes locally and then pull A's changes.
+
+Sometimes git can help merging the changes, if the changes are in different files or different places in the same file. Then follow this [tutorial](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/) to resolve it and push it.
 
 
