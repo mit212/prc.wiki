@@ -13,7 +13,7 @@ Version control is a must for professional engineering. Huge companies like goog
 # How to use GIT?
 We'll first go through a basic scenario where you want to copy the template prc repo, make some changes and push to your team's remote site on github.com. Then we'll talk about some common issues when using git.
 
-# Pre-requisite
+## Pre-requisite
 * An account on ```github.com```.
 * A repo created on ```github.com``` that you have access to. There is a url associated with the repo. TA can give you access to your team repo under ```mit212``` organization. Or you can create your own for practice. We'll use ```https://github.com/mit212/team1a.git``` as an example.
 
