@@ -81,3 +81,6 @@ In git gui, select the file you want to revoke, and then Ctrl-J.
 
 ## More questions?
 Since git is so widely used, it is very easy to find answers of how to do X in git by literally typing the questions in Google. So hopefully now you can use git in the simplest work flow. Based on this, you can practice it and learn more techniques of git from online resources.
+
+## Get extra credit for lab score ($$?)
+Complete the above instruction and send Peter (peterkty) a link to your repo.
