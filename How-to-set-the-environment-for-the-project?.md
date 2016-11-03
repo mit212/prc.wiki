@@ -6,6 +6,8 @@ On a robot computer or lab desktop, you can follow these steps after you create 
 
 3. And do ```rebash```.
 
+4. Later you can use ```getenv``` to know the current environment.
+
 # Under the hood
 If you set environment to [ENV] The ```~/.bashrc``` will run ```~/[ENV]/software/config/environment.sh```.
 
