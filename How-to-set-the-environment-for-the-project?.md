@@ -7,10 +7,11 @@ On a robot computer or lab desktop, you can follow these steps after you create 
 3. And do ```rebash```.
 
 # Under the hood
-If you set environment to [ENV] The ```~/.bashrc``` will run ```/home/robot/[ENV]/software/config/environment.sh```.
-```~/.bashrc``` is a shell script that will be invoked to setup the shell environment variables when the shell starts.
+If you set environment to [ENV] The ```~/.bashrc``` will run ```~/[ENV]/software/config/environment.sh```.
 
-Use a text editor like geany to open ```~/.bashrc``` by ```geany ~/.bashrc```. There is a section looks like this
+Shell script ```~/.bashrc``` will be invoked to setup the shell environment variables when the shell starts.
+
+Use a text editor like geany to open ```~/.bashrc``` by ```geany ~/.bashrc```. There is a section looks like this. And it will usually fall into the default * category of the CASE.
 ```
 case $ENV in
     "lab5")
@@ -23,7 +24,7 @@ case $ENV in
          source $HOME/prc/software/config/environment.sh
        fi
        ;;
-     *)  # By default will find the $ENV under $HOME directory
+     *)   # By default will find the $ENV under $HOME directory
        if [ -f $HOME/$ENV/software/config/environment.sh ]; then
          source $HOME/$ENV/software/config/environment.sh
        fi
