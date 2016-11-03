@@ -31,7 +31,7 @@ case $ENV in
 esac
 ```
 
-Also open the file $HOME/$ENV/software/config/environment.sh. This file has a section to include ROS environment and also other aliases and functions. The section that setup ROS looks like this.
+Also open the file $HOME/$ENV/software/config/environment.sh. This file has a section to include ROS environment and also other aliases and functions. The section that setup ROS looks like the following:
 ```
 set_ros()
 {
