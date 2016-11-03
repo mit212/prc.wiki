@@ -1,4 +1,4 @@
-On a robot computer or lab desktop, you can follow these steps after you create a new repo from the GIT tutorial. If you are using your own machine first follow the *Install Software* instructions at the end of this tutorial.
+On a robot computer or lab desktop, you can follow these steps after you create a new repo from the GIT tutorial. If you are using your own machine, follow the *Install Software* instructions at the end of this tutorial before you proceed.
 
 1. Locate where is your repo. It is recommended to put it directly under your home folder. I.e. your repo is at ```/home/robot/team1a/```.
 
