@@ -43,3 +43,12 @@ set_ros()
   fi
 }
 ```
+# Install software on your Ubuntu 16.04.01 machine
+If you want to work on your laptop, do the following things to install related software.
+```
+git clone https://github.com/mit212/me212bashrc.git
+cd me212bashrc
+./install.sh           # need sudo password
+./install_software.sh  # will take some time
+```
+
