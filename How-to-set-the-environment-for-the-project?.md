@@ -52,5 +52,6 @@ git clone https://github.com/mit212/me212bashrc.git
 cd me212bashrc
 ./install.sh           # need sudo password
 ./install_software.sh  # will take some time
+source ~/.bashrc       # reload the new ~/.bashrc file
 ```
 
