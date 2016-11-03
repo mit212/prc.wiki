@@ -1,0 +1,44 @@
+On a robot computer or lab desktop, you can follow these steps after you create a new repo from the GIT tutorial.
+
+1. First locate where is your repo. It is recommended to put it directly under your home folder. I.e. your repo is at ```/home/robot/team1a/```.
+
+2. Then you can type ```setenv team1a```.
+
+3. And do ```rebash```.
+
+# Under the hood
+If you set environment to [ENV] The ```~/.bashrc``` will run ```/home/robot/[ENV]/software/config/environment.sh```.
+```~/.bashrc``` is a shell script that will be invoked to setup the shell environment variables when the shell starts.
+
+Use a text editor like geany to open ```~/.bashrc``` by ```geany ~/.bashrc```. There is a section looks like this
+```
+case $ENV in
+    "lab5")
+       if [ -f $HOME/me212lab5/software/config/environment.sh ]; then
+         source $HOME/me212lab5/software/config/environment.sh
+       fi
+       ;;
+    "prc") 
+       if [ -f $HOME/prc/software/config/environment.sh ]; then
+         source $HOME/prc/software/config/environment.sh
+       fi
+       ;;
+     *)  # By default will find the $ENV under $HOME directory
+       if [ -f $HOME/$ENV/software/config/environment.sh ]; then
+         source $HOME/$ENV/software/config/environment.sh
+       fi
+       ;;
+esac
+```
+
+Also open the file $HOME/$ENV/software/config/environment.sh. This file has a section to include ROS environment and also other aliases and functions. The section that setup ROS looks like this.
+```
+set_ros()
+{
+  if [ -f $CODE_BASE/catkin_ws/devel/setup.bash ]; then
+    source $CODE_BASE/catkin_ws/devel/setup.bash
+  else
+    source /opt/ros/kinetic/setup.bash
+  fi
+}
+```
