@@ -12,18 +12,23 @@ ifconfig
 ``` 
 If it is connected with the ethernet cable then the ip should be 192.168.1.X, where X is robot number + 10. If it is connected with wifi, then it will be random value. It is possible to have both connections exist at the same time. They will have different addresses.
 
-2. On the other computer (desktop or your laptop)
+2. On the other computer that is connected to me212net router (a desktop in lab or your laptop), type
 ```
+ssh robot@ip -X  # -X means with GUI
 ```
- geany 
-pman can only run one at a time. Type ROS run or launch. 
-Meld.
-Open
-FileZillag
+It may ask for password. It is written around the battery area in the lab.
+Now you can use all the commands that you normally run on the robot:
+1. run ```geany [Filename]``` to edit files remotely.
+2. run ```rosrun```, ```roslaunch```.
+3. run ```pman``` to start processes. Be careful of what commands that you send to the robot. You can only run one pman at a time. 
+4. run ```open .``` to open a gui for the current folder.
+There are many more things that can be done through ssh.
+5. run ```meld file1 file2```,  ```meld folder1 folder2```. This helps you compare and merge files.
+6. run ```filezilla```. This help you transfer files. Remember to add port number e.g. 22.
+
 
 Use rosrun to run system components and use ssh command to run the test program that you are developing
 2. Use ROS set rosmasteruri to see rviz
-3. Use remote launching
 
 
 # Robot is a rare resource.
