@@ -66,6 +66,7 @@ From http://www.umiacs.umd.edu/~cteo/umd-erratic-ros-data/README-rvis-remote
 # Robot is a rare resource
 
 Normally all the major development should be done without the robot and on other machines. Team members will schedule robot time of < 1 hr (e.g. use google calendar) to test your program or log some data to process offline. The development flow looks like the following
+
 1. Get some data from the robot: to understand the format and data received.
 2. Do your development on other machine: you create a git branch e.g. object_detection, to implement a component. Test as much as possible with visualization tools or simulation.
 3. Test it on the robot: you push your git branch to github, and then on the robot do ```git pull``` and ```git checkout``` the code. (Here the git instruction is handwavy)
@@ -73,5 +74,6 @@ Normally all the major development should be done without the robot and on other
 5. If it is successful, then merge the branch to master. Otherwise, still commit and push to your branch, work more offline and test it again.  
 
 Experienced engineers can use very little robot time in the flow. Two tips:
+
 1. Test more things virtually without the robot in step 2. For example, when developing the navigation, the visualization should make sure all the way points are correct. No typo and logic is correct. 
 2. Identify key experiments to conduct on the robots. Most of them require real physics such as testing whether or not the gripper can grasp an item. 
