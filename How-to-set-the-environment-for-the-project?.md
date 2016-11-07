@@ -11,11 +11,11 @@ On a robot computer or lab desktop, you can follow these steps after you create 
 # Under the hood
 Here we explain what is going on when you type the above commands.
 
-If you set environment to [ENV] The ```~/.bashrc``` will run ```~/[ENV]/software/config/environment.sh```.
-
 Shell script ```~/.bashrc``` will be invoked to setup the shell environment variables when the shell starts.
+If you set environment to [ENV], the ```~/.bashrc``` will run ```~/[ENV]/software/config/environment.sh```.
 
-Use a text editor like geany to open ```~/.bashrc``` by ```geany ~/.bashrc```. There is a section looks like this. And it will usually fall into the default * category of the CASE.
+## Bashrc file
+Now let's take a look what's in side ```~/.bashrc```. Use a text editor like geany to open the file by ```geany ~/.bashrc```. There is a section looks like the following. Usually it will fall into the default * category of the CASE.
 ```
 case $ENV in
     "lab5")
@@ -36,7 +36,8 @@ case $ENV in
 esac
 ```
 
-Also open the file $HOME/$ENV/software/config/environment.sh. This file has a section to include ROS environment and also other aliases and functions. The section that setup ROS looks like the following:
+## Project environment file
+Open the file $HOME/$ENV/software/config/environment.sh. This file has a section to include ROS environment and also other aliases and functions. The section that setup ROS looks like the following:
 ```
 set_ros()
 {
