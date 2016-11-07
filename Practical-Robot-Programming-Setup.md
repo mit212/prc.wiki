@@ -4,7 +4,7 @@ In most programming task, you sit in front of your laptop or desktop equipped wi
 # Setups
 The idea is to edit files and run commands through network connection. The robot can connect to the me212net router through wifi or Ethernet. Ask TA if you need a wifi dongle. On the other hand, you connect your desktop or laptop also to the router. Then you can use IP address for communication.
 
-## Connect through ssh
+## Connect through ssh inside the lab
 ```ssh``` is a very powerful tool to remote login another computer and transfer files securely through unsecure network with an IP address and a port number (by default is 22). 
 1. find the local IP address of the robot with command 
 ```
@@ -27,8 +27,15 @@ There are many more things that can be done through ssh.
 5. run ```meld file1 file2```,  ```meld folder1 folder2```. This helps you compare and merge files.
 6. run ```filezilla```. This help you transfer files. Remember to add port number e.g. 22.
 
+## Connect through ssh from outside the lab
+This allows you to program the robot outside the lab. Ask Ryan or Peter to set it up for you. You will need a power supply for your robot instead of using the battery. 
 
-## Getting RVIS to work over multiple computers
+To connect ssh, you will use an external port number 22XX and the router's internet IP address (18.38.?.?, written on the white board) to connect to your robot. The router will connect the external port to the internal port 22 on the local IP address 192.168.1.XX.
+```
+ssh robot@18.38.?.? -p 22XX -X 
+```
+
+## Getting RVIZ to work over multiple computers
 
 Sometimes when we test the robot, we want to use rviz on the desktop computer to monitor the robot. To do this we need to set the local computer to locate the remote MASTER NODE in order to display the right information.
 
@@ -38,7 +45,7 @@ Assume:
 
 *** ssh into remote computer ***
 
-1. ssh -X erratic@192.168.1.0
+1. ssh -X robot@192.168.1.0
 2. At the remote terminal: export ROS_MASTER_URI=http://192.168.1.0:11311   #this ensures that we do not use localhost, but the real IP address as master node
 3. export ROS_IP=192.168.1.0 		#this ensures that ROS knows that we cannot use hostname directly (due to DHCP firewall issues)
 4. roscore
