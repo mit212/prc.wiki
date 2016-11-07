@@ -18,6 +18,7 @@ ssh robot@ip -X  # -X means with GUI
 ```
 It may ask for password. It is written around the battery area in the lab.
 Now you can use all the commands that you normally run on the robot:
+
 1. run ```geany [Filename]``` to edit files remotely.
 2. run ```rosrun```, ```roslaunch```.
 3. run ```pman``` to start processes. Be careful of what commands that you send to the robot. You can only run one pman at a time. 
@@ -27,9 +28,9 @@ There are many more things that can be done through ssh.
 6. run ```filezilla```. This help you transfer files. Remember to add port number e.g. 22.
 
 
-## Use ROS set rosmasteruri to see rviz
+## Getting RVIS to work over multiple computers
 
-A common task is to SSH into the robot's computer and run RVIZ to get the laser output and other visualization. Running RVIZ directly on the remote computer will not work due to the way RVIZ is implemented. The workaround is to run RVIZ locally. To do this we need to set the local computer to locate the remote MASTER NODE in order to display the right information.
+Sometimes when we test the robot, we want to use rviz on the desktop computer to monitor the robot. To do this we need to set the local computer to locate the remote MASTER NODE in order to display the right information.
 
 Assume:
 * IP: 192.168.1.0 // remote computer (robot)
