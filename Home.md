@@ -14,8 +14,10 @@ Announcement Oct 20, 21
 
 7. Staff store all the Dynamixel in the shelf to protect them. If you need to get your two Dynamixels, ask Ryan.
 
-8. You can pick a storage box in the back of the lab to store your hardware.
+8. Staff store all the WIFI dongles in the shelf. If you need one, ask TAs.
 
-9. Before you leave the lab, please return all the tools you borrow and keep the lab space clean and organized.
+9. You can pick a storage box in the back of the lab to store your hardware.
 
-10. Label your hardware items clearly with (2.12, item-id, date, person/team). For example, (2.12, motor1, 10/30/2016, team1a).
+10. Before you leave the lab, please return all the tools you borrow and keep the lab space clean and organized.
+
+11. Label your hardware items clearly with (2.12, item-id, date, person/team). For example, (2.12, motor1, 10/30/2016, team1a).
