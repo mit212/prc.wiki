@@ -9,6 +9,8 @@ On a robot computer or lab desktop, you can follow these steps after you create 
 4. Later you can use ```getenv``` to know the current environment.
 
 # Under the hood
+Here we explain what is going on when you type the above commands.
+
 If you set environment to [ENV] The ```~/.bashrc``` will run ```~/[ENV]/software/config/environment.sh```.
 
 Shell script ```~/.bashrc``` will be invoked to setup the shell environment variables when the shell starts.
