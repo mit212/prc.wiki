@@ -1,4 +1,4 @@
-# How different is it from usual programming.
+# How different it is from normal programming
 In most programming task, you sit in front of your laptop or desktop equipped with a monitor of appropriate size, mouse and keyboard. However in many robots it is impossible to put a screen that is good for programming for long time because of space constraint, like our robot base. And in the most cases there is no screen but a computer on the robot. Also, the robot moves when you test it. It will be painful to chase your robot while you are programming. So here we list 2 common setups for robot programming besides the one that we did in the previous labs (physically connect monitor and keyboard/mouse to the robot).
 
 # Setups
