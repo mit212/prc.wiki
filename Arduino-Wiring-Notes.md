@@ -1,4 +1,3 @@
-# Arduino Wiring Notes
 ## Occupied Pins
 The following pins are occupied on your robot's Arduino  
 0,1      - Serial communication  
